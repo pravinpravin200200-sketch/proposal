@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine's Day Flip Book</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="teddy-bear.png">
+</head>
+<body>
+
+  <div id="hedlinecontainer">
+    <div id="shine">Happy Valentine's Day💞</div>
+  </div>
+  
+
+  <div class="gallery">
+    <img src="couple img 2.jpeg" alt="a lovely kiss in the night">
+    <img src="couple img 3.jpeg" alt="a women inside a car">
+    <img src="couple.jpeg" alt="a baby">
+    <img src="couple img 4.jpeg" alt="a girl in the forest">
+    <img src="couple img 5.jpeg" alt="a girl">
+  </div> 
+  <br>
+  <br>
+  <br>
+  <br>
+
+  <a href="letter.html">Click here to see the letter</a>
+
+  <!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #ffe6f0;
+}
+
+.heart {
+  position: fixed;
+  top: -10px;
+  color: #ff4d88;
+  font-size: 20px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh);
+  }
+}
+</style>
+</head>
+<body>
+
+<script>
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+  heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
